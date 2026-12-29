@@ -10,14 +10,13 @@ Final-year Mechatronics Engineering project at İstanbul Bilgi University, Decem
 
 ## Status
 
-**It has not been in the water yet.** This was the state on 23 December 2026:
+State on 29 December 2026, newer than the report and slides:
 
 | | |
 |---|---|
 | ✅ | Mechanical cartridge printed and assembled |
-| ✅ | Every motor driven from a PC over Wi-Fi, on the bench |
-| ⚠️ | Runs on USB power but not on the battery. Fault not found yet |
-| ⬜ | Leak, float, trim and powered water tests |
+| ✅ | Electronics, motors and Wi-Fi control work, also on battery power |
+| 🔄 | Water tests partly done, with the empty tube |
 
 The performance numbers below are calculated, not measured.
 
@@ -42,7 +41,7 @@ The performance numbers below are calculated, not measured.
 - **Steering.** A servo turns the rudder through a second pair of magnet discs and two small bevel gears.
 - **Diving.** Two small gear motors drive M5 screws that pull water into the syringes or push it out. The screws hold their position with the power off.
 - **Control.** The submarine makes its own Wi-Fi network. You open a web page and drive it with sliders. If the link drops for 1 second, every motor stops.
-- **Charging.** Designed for wireless charging through the bow window. Not tested yet.
+- **Charging.** Designed for wireless charging through the bow window.
 
 <br clear="right">
 
