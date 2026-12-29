@@ -136,3 +136,7 @@ The circuit board files are in [`design/pcb`](design/pcb).
 ## Team
 
 Dağlar Duman, Alper Sarıbal and Ahmet Fazlı Akyol. Supervisor: Dr. Eren Tosyalı.
+
+## Licence
+
+[MIT](LICENSE)
