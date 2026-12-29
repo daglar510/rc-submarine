@@ -1,0 +1,49 @@
+=== mass model (without lead and ballast water)
+dry mass m0 = 649.7 g  (+-22.6 g RSS, +-78.4 g worst case)
+CG without lead: y -221.0  z -1.68  x -0.00 mm
+sealed envelope 834.4 cm3 at y -204.4; external parts 42.3 cm3 if sealed, 29.9 cm3 if flooded
+--- outside parts sealed: displacement 876.7 cm3 -> 874.9 g buoyancy
+lead for neutral at 5 mL: 220.2 g (+-22.6 g); its centre must sit at y = -196.3 mm for level trim
+CB y -215.2 z -0.12 | CG y -215.2 z -5.07 | BG (CB above CG) = 4.94 mm
+--- outside parts flooded: displacement 864.3 cm3 -> 862.5 g buoyancy
+lead for neutral at 5 mL: 207.9 g (+-22.6 g); its centre must sit at y = -182.5 mm for level trim
+CB y -212.1 z -0.06 | CG y -212.1 z -4.92 | BG (CB above CG) = 4.86 mm
+
+=== groups
+Pressure hull                          188.7 g +- 8.9  y  -202.2  z    0.0
+Battery                                115.0 g +-15.0  y  -124.8  z   -3.8
+Propulsion + steering (inside)          96.5 g +- 3.0  y  -369.5  z   -4.4
+Sled (PETG)                             76.6 g +-11.7  y  -233.3  z  -12.0
+Ballast drive                           67.6 g +- 2.4  y  -213.7  z    8.3
+Electronics + wiring                    52.0 g +- 3.5  y   -69.1  z    2.9
+Tail, duct, prop, rudder (outside)      43.0 g +- 4.2  y  -428.0  z   -1.4
+Other                                   10.2 g +- 5.0  y  -101.9  z    3.2
+
+=== syringe states (sealed case, lead 220.2 g at y -196.3)
+water  0.0 mL: net upward  +4.99 g (+0.0490 N), CG-CB offset  +0.5 mm, BG 4.96 mm -> pitch  -5.5 deg (bow up +)
+water  2.5 mL: net upward  +2.50 g (+0.0245 N), CG-CB offset  +0.2 mm, BG 4.95 mm -> pitch  -2.6 deg (bow up +)
+water  5.0 mL: net upward  +0.00 g (+0.0000 N), CG-CB offset  +0.0 mm, BG 4.94 mm -> pitch  -0.0 deg (bow up +)
+water  7.5 mL: net upward  -2.50 g (-0.0245 N), CG-CB offset  -0.2 mm, BG 4.94 mm -> pitch  +2.2 deg (bow up +)
+water 10.0 mL: net upward  -4.99 g (-0.0490 N), CG-CB offset  -0.4 mm, BG 4.93 mm -> pitch  +4.1 deg (bow up +)
+
+=== planned lead loading {' pad G, trim to suit):1/Lead 1': 52, ' pad G, trim to suit):1/Lead 2': 47, ' pad G, trim to suit):1/Lead 3': 27, ' pad G, trim to suit):1/Lead 4': 28, ' pad G, trim to suit):1/Lead 5': 69, ' pad G, trim to suit):1/Lead 6': 0, ' pad G, trim to suit):1/Lead 7': 0}: 223 g, centre y -133.5
+sealed  0.0 mL: net   +2.2 g, CG +16.6 mm from CB, pitch -73.3 deg (bow up +)
+sealed  5.0 mL: net   -2.8 g, CG +16.0 mm from CB, pitch -72.7 deg (bow up +)
+sealed 10.0 mL: net   -7.8 g, CG +15.6 mm from CB, pitch -72.3 deg (bow up +)
+flooded  0.0 mL: net  -10.2 g, CG +13.5 mm from CB, pitch -69.6 deg (bow up +)
+flooded  5.0 mL: net  -15.1 g, CG +13.0 mm from CB, pitch -68.8 deg (bow up +)
+flooded 10.0 mL: net  -20.1 g, CG +12.5 mm from CB, pitch -68.1 deg (bow up +)
+sealed: 220 g with aft trays filled first -> centre y -208.9 (needed -196.3)
+flooded: 208 g with aft trays filled first -> centre y -215.8 (needed -182.5)
+
+=== level loading, trays A-F + pad G (whole grams)
+sealed {'Lead 1': 37.0, 'Lead 2': 0.0, 'Lead 3': 9.0, 'Lead 4': 33.0, 'Lead 5': 73.0, 'Lead 6': 52.0, 'Lead 7': 16.0} = 220 g, centre y -196.3
+    0.0 mL: net  +5.2 g, CG +0.48 mm from CB, BG 4.81, pitch  -5.7 deg (bow up +)
+    5.0 mL: net  +0.2 g, CG -0.00 mm from CB, BG 4.80, pitch  +0.1 deg (bow up +)
+   10.0 mL: net  -4.8 g, CG -0.36 mm from CB, BG 4.79, pitch  +4.2 deg (bow up +)
+flooded {'Lead 1': 58.0, 'Lead 2': 13.0, 'Lead 3': 0.0, 'Lead 4': 0.0, 'Lead 5': 69.0, 'Lead 6': 52.0, 'Lead 7': 16.0} = 208 g, centre y -182.0
+    0.0 mL: net  +4.8 g, CG +0.62 mm from CB, BG 4.73, pitch  -7.5 deg (bow up +)
+    5.0 mL: net  -0.1 g, CG +0.12 mm from CB, BG 4.72, pitch  -1.4 deg (bow up +)
+   10.0 mL: net  -5.1 g, CG -0.25 mm from CB, BG 4.70, pitch  +3.1 deg (bow up +)
+   battery -15 g, same lead: net +15.2 g, pitch +17.8 deg
+   battery +15 g, same lead: net -14.8 g, pitch -17.2 deg

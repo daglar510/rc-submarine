@@ -1,0 +1,38 @@
+{
+  "base_id": "GFSA04",
+  "customized_plate_temp": [
+    "74"
+  ],
+  "customized_plate_temp_initial_layer": [
+    "90"
+  ],
+  "epoxy_resin_plate_temp_initial_layer": [
+    "90"
+  ],
+  "filament_settings_id": [
+    "Kingroon PETG KR-PETG002Y-1CH @Creality Ender-3 V3 SE 0.4 nozzle"
+  ],
+  "from": "User",
+  "hot_plate_temp": [
+    "74"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "90"
+  ],
+  "inherits": "Generic PETG @Creality Ender-3 V3 SE 0.4 nozzle",
+  "is_custom_defined": "0",
+  "name": "Kingroon PETG KR-PETG002Y-1CH @Creality Ender-3 V3 SE 0.4 nozzle",
+  "nozzle_temperature": [
+    "240"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "240"
+  ],
+  "textured_plate_temp": [
+    "74"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "90"
+  ],
+  "version": "26.4.28.19"
+}

@@ -1,0 +1,163 @@
+{
+ "p_ref_MPa": 0.019580760000000003,
+ "hand": {
+  "tube_hoop_per_MPa": 13.020833333333334,
+  "tube_axial_per_MPa": 6.510416666666667,
+  "pcr_long": 0.5028707887588665,
+  "L_crit": 277.50000000000006,
+  "pcr_WT": 0.31990417451912556,
+  "ovality": {
+   "0.25%_tensile": 0.4929702417103443,
+   "0.25%_long-term": 0.41365371646079907,
+   "0.5%_tensile": 0.48349119719586,
+   "0.5%_long-term": 0.3630894138906123,
+   "1%_tensile": 0.46568559263542575,
+   "1%_long-term": 0.2996155879924005
+  },
+  "window_ss_sigma_per_MPa": 66.50352772191897,
+  "window_cl_sigma_per_MPa": 39.46796897443262,
+  "window_ss_w_per_MPa": 1.7273641341835333,
+  "window_cl_w_per_MPa": 0.4406869392609758,
+  "floor_strip_sigma_per_MPa": 72.0,
+  "floor_strip_w_per_MPa": 0.4377069473684211,
+  "cap_force_per_MPa": 1963.4954084936207,
+  "syringe_force_per_MPa": 113.09733552923255
+ },
+ "tube": {
+  "ur_mm": -0.00160041,
+  "hoop_bore": -0.262906,
+  "axial": -0.127515,
+  "lam1": 26.86447,
+  "lam3": 34.468283,
+  "pcr": 0.5260267395972,
+  "nodes": 15656.0
+ },
+ "bowcap": {
+  "win_seqv": 0.977095,
+  "win_s1": 0.698014,
+  "win_uy": -0.0158028,
+  "cap_seqv": 1.52245,
+  "cap_s1": 0.894891,
+  "cap_usum": 0.000909729,
+  "gland_ux": [
+   -0.000101757,
+   0.000219294
+  ],
+  "nodes": 8146.0,
+  "cap_max_at": [
+   21.4,
+   4.0
+  ]
+ },
+ "rearcap_a": {
+  "nodes": 52980.0,
+  "elems": 32798.0,
+  "seqv": 0.958391,
+  "seqv_at": [
+   -4.5,
+   1.88192,
+   1.5
+  ],
+  "s1": 0.341423,
+  "s1_at": [
+   0.0094938,
+   -6.24963,
+   1.5
+  ],
+  "usum": 0.00948849,
+  "floor_uz": [
+   0.00914494,
+   0.00756163
+  ],
+  "gland_ur": [
+   0.000314332,
+   0.00132571
+  ],
+  "floor_seqv": 0.958391,
+  "floor_s1": 0.341423,
+  "vol": 16590.8
+ },
+ "rearcap": {
+  "nodes": 111330.0,
+  "elems": 71409.0,
+  "seqv": 1.20945,
+  "seqv_at": [
+   -4.5,
+   1.20211,
+   1.5
+  ],
+  "s1": 0.34322,
+  "s1_at": [
+   1.3164e-15,
+   -6.33013,
+   1.5
+  ],
+  "usum": 0.00918618,
+  "floor_uz": [
+   0.00892187,
+   0.00732946
+  ],
+  "gland_ur": [
+   0.000154198,
+   0.00116354
+  ],
+  "floor_seqv": 1.20945,
+  "floor_s1": 0.34322,
+  "vol": 16590.8
+ },
+ "limits": [
+  {
+   "item": "Tube buckling, ideal (FEA)",
+   "p_MPa": 0.5260267395972,
+   "depth_m": 53.72894,
+   "criterion": "elastic collapse"
+  },
+  {
+   "item": "Tube buckling, 0.5 % out-of-round (hand)",
+   "p_MPa": 0.3630894138906123,
+   "depth_m": 37.0863453605082,
+   "criterion": "first yield at 10 MPa"
+  },
+  {
+   "item": "Tube hoop stress",
+   "p_MPa": 0.768,
+   "depth_m": 78.4443504746496,
+   "criterion": "10 MPa long-term acrylic"
+  },
+  {
+   "item": "Window bending (FEA)",
+   "p_MPa": 0.20039770953694372,
+   "depth_m": 20.468838751605524,
+   "criterion": "10 MPa long-term acrylic"
+  },
+  {
+   "item": "Bow cap (FEA)",
+   "p_MPa": 0.25722696968701764,
+   "depth_m": 26.273440835495418,
+   "criterion": "20 MPa across layers"
+  },
+  {
+   "item": "Rear cap well floor (hand, clamped edge)",
+   "p_MPa": 0.2777777777777778,
+   "depth_m": 28.372522596444448,
+   "criterion": "20 MPa across layers"
+  },
+  {
+   "item": "Rear cap peak (FEA, sharp corner)",
+   "p_MPa": 0.3237961056678656,
+   "depth_m": 33.07288436892803,
+   "criterion": "20 MPa across layers"
+  }
+ ],
+ "cases": {
+  "0.5": {
+   "p_kPa": 4.89519
+  },
+  "2.0": {
+   "p_kPa": 19.58076
+  },
+  "5.0": {
+   "p_kPa": 48.95190000000001
+  }
+ }
+}

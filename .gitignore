@@ -1,0 +1,9 @@
+# Your own Wi-Fi password: copy wifi_name.example.h to wifi_name.h and edit it
+firmware/sub_control/wifi_name.h
+
+# Solver output, rebuilt by the scripts (needs ANSYS)
+*.h5
+*.trn
+design/sim/pressure/run/
+
+__pycache__/
