@@ -6,7 +6,7 @@ A 3D-printed, remote-controlled submarine in a 50 mm acrylic tube. Everything in
 
 Final-year Mechatronics Engineering project at İstanbul Bilgi University, December 2026.
 
-**[Report (PDF)](docs/final-report.pdf)** · **[Slides (PDF)](docs/final-presentation.pdf)** · **[CAD model (Fusion)](design/submarine-cartridge-motorobit.f3d)** · **[Print files](design/print)** · **[Firmware](firmware)**
+**[Report (PDF)](docs/final-report.pdf)** · **[Slides (PDF)](docs/final-presentation.pdf)** · **CAD: [Fusion](cad/submarine.f3d), [STEP](cad/submarine.step)** · **[Print files](design/print)** · **[Firmware](firmware)**
 
 ## Status
 
@@ -125,7 +125,8 @@ The circuit board files are in [`design/pcb`](design/pcb).
 | Folder | Contents |
 |---|---|
 | `docs` | Report, slides and pictures |
-| `design` | CAD model, the script that generates it, wiring |
+| `cad` | The whole submarine as a Fusion file (`.f3d`) and a STEP file |
+| `design` | The script that generates the CAD model, wiring |
 | `design/print` | Print files and filament profile |
 | `design/assembly-guide` | Step-by-step guide |
 | `design/pcb` | Circuit board, drill and laser files, wiring pictures |
