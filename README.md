@@ -117,7 +117,7 @@ The circuit board files are in [`design/pcb`](design/pcb).
 
 - **Measure the battery before every dive.** The board cannot read it and gives no low-battery warning.
 - **Keep it on a safety line.** Wi-Fi does not work under water, and the submarine does not surface by itself.
-- **Stay at or below 70 % propeller power and 20° of rudder.** The propeller driver (L9110S) is rated for only 0.8 A. The control page allows more than the analysis says is safe.
+- **Stay at or below 90 % propeller power and 20° of rudder.** The propeller only starts at about 60–70 %. If it does not turn, set it back to zero at once: a stalled motor overloads the driver (L9110S, 0.8 A). The control page allows more than the analysis says is safe.
 - **Charge with the tube open**, and never leave a charging LiPo alone.
 
 ## Folders
